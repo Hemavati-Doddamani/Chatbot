@@ -1,0 +1,10 @@
+{
+  "name": "StorySphere",
+  "description": "A warm, imaginative, voice-enabled storytelling chatbot with genre stories, interactive adventures, custom story creation, microphone prompts, and live story dictation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
